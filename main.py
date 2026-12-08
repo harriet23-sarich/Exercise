@@ -20,6 +20,6 @@ if __name__ == "__main__":
     average = calculate_average(marks)
     grade = calculate_grade(average)
 
-    print("student Grade Calculator")
+    print("student Grade Calculator - version 2")
     print("Average:", average)
     print("Grade:", grade)
